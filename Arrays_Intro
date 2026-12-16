@@ -1,0 +1,51 @@
+//1
+
+/**
+ * Write a description of class Arrays here.
+ *
+ * @author (your name)
+ * @version (a version number or a date)
+ */
+public class Arrays
+{
+    
+    public static void main(String args[])
+    {
+        int [] type = new int[10];
+        for(int i = 0 ; i < type.length ; i++ )
+        {
+        type[i] =(int)(Math.random() * (49) + 1);
+        System.out.println("Pos : " + i + "number :" + type[i]);
+        }
+    
+    
+    }
+}
+
+//2
+
+/**
+ * Write a description of class Arrays here.
+ *
+ * @author (your name)
+ * @version (a version number or a date)
+ */
+public class Arrays
+{
+    
+    public static void main(String args[])
+    {
+     String [] roster = {"Olive","Jacb","Kai","Teg","Yan"};
+     for(int i = 0 ; i < roster.length-1; i++)
+         {
+            System.out.println(roster[i]);
+         }
+    for(int i =  roster.length-1; i >= 0 ; i--)
+         {
+            System.out.println(roster[i]);
+         }
+     
+     
+    
+    }
+}
