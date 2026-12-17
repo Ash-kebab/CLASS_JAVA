@@ -49,3 +49,80 @@ public class Arrays
     
     }
 }
+
+//3
+import java.util.Scanner;
+
+/**
+ * Write a description of class Arrays here.
+ *
+ * @author (your name)
+ * @version (a version number or a date)
+ */
+public class Arrays
+{
+    
+    public static void main(String args[])
+    {
+      Scanner s = new Scanner(System.in);
+      String [] names = new String[6];
+      double [] price = new double [names.length];
+      
+      for(int i = 0 ; i < names.length-1 ; i++ )
+      {
+       names[i] = s.nextLine();
+       price[i] = s.nextDouble();
+       s.nextLine();
+      }
+      for(int i = 0 ; i < names.length-1 ; i++ )
+      {System.out.println(names[i] + ":" + price[i]);}
+      
+      
+      
+      
+      
+     
+    
+    }
+}
+//4
+
+import java.util.Scanner;
+
+/**
+ * Write a description of class Arrays here.
+ *
+ * @author (your name)
+ * @version (a version number or a date)
+ */
+public class Arrays
+{
+    
+    public static void main(String args[])
+    {
+      Scanner s = new Scanner(System.in);
+      double [] temp = {72.5, 68.0, 75.3, 80.1, 77.8, 65.4, 70.0};
+      int [] day = new int [temp.length];
+      
+      for(int i = 0 ; i < temp.length - 1 ; i++ )
+      {
+       day[i]= i+1 ;
+       System.out.println(day[i]+" "+temp[i]);
+      }
+      int count = 0;
+      double max = s.nextDouble();
+      for(int i = 0 ; i < temp.length-1 ; i++ )
+      {if (temp[i] > max )
+        {count++;}
+    }
+    
+    System.out.println("Days warmer : " + count );
+      
+      
+      
+      
+      
+     
+    
+    }
+}
