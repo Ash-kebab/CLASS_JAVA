@@ -52,3 +52,91 @@ import java.util.Scanner;
 }
 
 //2
+import java.util.Scanner;
+    public class Arrays
+    {
+    public static int findMax(int [] a)
+    {
+    int max = Integer.MIN_VALUE;
+    for (int i = 0 ; i < a.length -1 ; i++ )
+    {
+    if(a[i] > max)
+    {
+    max = a[i];
+    }
+    }
+    return max;
+    }
+    
+     public static int findMin(int [] a)
+    {
+    int min = Integer.MAX_VALUE;
+    for (int i = 0 ; i < a.length -1 ; i++ )
+    {
+    if(a[i] < min)
+    {
+    min = a[i];
+    }
+    }
+    return min;
+    }
+    
+     public static int getRange(int [] a)
+    {
+    int range;
+    range = findMax(a) -findMin(a) ; 
+    return range;
+    }
+    public static void main(String args[])
+    {
+        int [] a = new int [10];
+        for(int i  = 0 ; i < a.length ; i ++)
+        {a[i] = (int) (((Math.random()*(101)) - 50));}
+           for(int i  = 0 ; i < a.length ; i ++)
+        {System.out.print(a[i] + " ");}
+        System.out.println("Min is " + findMin(a));
+        System.out.println("Max is " + findMax(a));
+        System.out.println("Range is " + getRange(a));
+        
+        
+        
+        
+       
+    }
+}
+//3
+import java.util.Scanner;
+    public class Arrays
+    {
+      public static int linearSearch(int [] a , int  v)
+      {
+        for (int i = 0 ; i < a.length ; i++)
+        {
+        if (a[i] == v )
+        {
+        return a[i];
+        }
+        }
+        
+        return -1 ;
+      }
+       public static boolean containsWord(String [] a , String  v)
+      {
+        for (int i = 0 ; i < a.length ; i++)
+        {
+        if (a[i].equals(v) )
+        {
+        return true;
+        }
+        }
+        return false ;
+      }
+      
+    public static void main(String args[])
+    {
+        Scanner s = new Scanner(System.in);
+        
+        
+    
+    }
+    }
